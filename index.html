@@ -1,0 +1,75 @@
+<html lang="en-us">
+<head>
+    <title>Age of Empires: Realms of War</title>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Realms of War">
+    <meta name="theme-color" content="#141210">
+
+    <script src="https://pygame-web.github.io/cdn/0.9.3/pythons.js" type=module id=site data-LINES=57 data-CONSOLE=25 data-python=python3.12 data-os=vtx,fs,snd,gui async defer>#<!--
+import sys
+import asyncio
+import platform
+import json
+from pathlib import Path
+
+async def custom_site():
+    import embed
+    platform.document.body.style.background = "#12100e"
+    import pygame
+    def compose():
+        pygame.display.update()
+    await TopLevel_async_handler.start_toplevel(platform.shell, console=window.python.config.debug)
+    __import__(__name__).__file__ = str(task)
+    def ui_callback(pkg, error=None):
+        if error:
+            print(f"{error}: {pkg}")
+    await shell.source(PyConfig.orig_argv[-1], callback=ui_callback)
+
+asyncio.run(custom_site())
+# --></script>
+
+    <style>
+        html, body {
+            width: 100%;
+            height: 100%;
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            background-color: #12100e;
+            touch-action: none;
+            -webkit-user-select: none;
+            user-select: none;
+            -webkit-touch-callout: none;
+        }
+        canvas.emscripten {
+            border: 0 none;
+            background-color: #12100e;
+            width: 100vw;
+            height: 100vh;
+            object-fit: contain;
+            display: block;
+            margin: auto;
+            touch-action: none;
+        }
+        #transfer {
+            color: #f4d68c;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding-top: 38vh;
+            font-size: 18px;
+        }
+    </style>
+</head>
+<body>
+    <div id="transfer">
+        <div id="status">Loading Age of Empires: Realms of War...</div>
+        <progress value="0" max="100" id="progress"></progress>
+    </div>
+    <canvas class="emscripten" id="canvas" oncontextmenu="event.preventDefault()" tabindex="1"></canvas>
+</body>
+</html>
