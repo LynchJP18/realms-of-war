@@ -1,4 +1,5 @@
 <html lang="en-us"><script src="https://pygame-web.github.io/cdn/0.9.3/pythons.js" type=module id="site" data-python="python3.12" data-LINES=42 data-COLUMNS=132 data-os="vtx,snd,gui" async defer>#<!--
+
 print("""
 Loading aoe1_python from aoe1_python.apk
     Pygbag Version : 0.9.3
@@ -22,7 +23,7 @@ from pathlib import Path
 # do not rename
 async def custom_site():
     import embed
-    platform.document.body.style.background = "#12100e"
+    platform.document.body.style.background = "#7f7f7f"
 
     platform.window.transfer.hidden = true
     platform.window.canvas.style.visibility = "visible"
@@ -177,14 +178,14 @@ function show_infobox() {
 
 </script>
 
-    <title>Realms of War</title>
+    <title>aoe1_python</title>
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=5.0, user-scalable=yes, viewport-fit=cover">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="height=device-height, initial-scale=1.0">
     <meta name="mobile-web-app-capable" content="yes">
-    <meta name="apple-mobile-web-app-capable" content="yes">
-    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-    <meta name="apple-mobile-web-app-title" content="Realms of War">
+    <meta name="apple-mobile-web-app-capable" content="yes"/>
+
 
     <link rel="icon" type="image/png" href="favicon.png" sizes="16x16">
 
@@ -195,7 +196,7 @@ function show_infobox() {
             margin-top: 20px;
             margin-left: 30px;
             font-weight: bold;
-            color: rgb(180, 170, 150);
+            color: rgb(120, 120, 120);
         }
 
         #progress {
@@ -205,11 +206,11 @@ function show_infobox() {
 
         #infobox {
             position: fixed; /* center relative to viewport */
-            background: #231e18;
-            color: #f4d68c;
-            border: 1px solid #c9a45c;
+            background: green;
+            color: blue;
             font-weight: bold;
             padding: 12px 24px;
+ /*           display: none; */
             z-index: 999999;
         }
         div.emscripten { text-align: center; }
@@ -217,13 +218,13 @@ function show_infobox() {
         div.thick_border { border: 4px solid black; }
 
         /* the canvas *must not* have any border or padding, or mouse coords will be wrong */
+        /* average size of droid screen 470dp x 320dp  */
         canvas.emscripten {
             border: 0px none;
             background-color: transparent;
             width: 100%;
             height: 100%;
             z-index: 5;
-            touch-action: pinch-zoom;
 
             padding: 0;
             margin: 0 auto;
@@ -238,8 +239,8 @@ function show_infobox() {
         body {
             font-family: arial;
             margin: 0;
-            padding: 0;
-            background-color: #12100e;
+            padding: none;
+            background-color:powderblue;
         }
 
         .topright{
@@ -422,8 +423,8 @@ frameborder="1"
             .then((html) => {
                 info_inline(html);
         })
-            .catch((error) => {
-                console.warn(error);
+        .catch((error) => {
+            console.warn(error);
         });
     }
 
